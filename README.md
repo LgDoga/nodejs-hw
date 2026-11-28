@@ -1,6 +1,6 @@
 # nodejs-hw
 
-Express-додаток для роботи з нотатками (GoIT, Node.js, ДЗ 1).
+Express + MongoDB (Mongoose) API для нотаток (GoIT, Node.js).
 
 ## Запуск
 
@@ -10,10 +10,12 @@ npm run dev   # розробка (nodemon)
 npm start     # продакшн
 ```
 
-Змінна оточення: `PORT` (за замовчуванням 3000).
+Змінні оточення (`.env`): `PORT`, `MONGO_URL`.
 
 ## Маршрути
 
 - `GET /notes`
 - `GET /notes/:noteId`
-- `GET /test-error`
+- `POST /notes`
+- `PATCH /notes/:noteId`
+- `DELETE /notes/:noteId`
